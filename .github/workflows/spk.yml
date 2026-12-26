@@ -1,12 +1,9 @@
 name: Synology package
 
 # Builds the .spk (Package Center) for amd64 Synology models and the Package Center source file.
-#   push on main -> release "edge" (pre-release) + source entry flagged beta
-#   tag vX.Y.Z   -> release vX.Y.Z + source entry (stable)
+#   run on main  -> release "edge" (pre-release) + source entry flagged beta
+#   run on a vX.Y.Z tag -> release vX.Y.Z + source entry (stable)
 on:
-  push:
-    branches: [main]
-    tags: ["v*"]
   workflow_dispatch:
 
 jobs:

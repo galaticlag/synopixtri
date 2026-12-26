@@ -2,12 +2,9 @@ name: Docker image
 
 # Publishes the image to ghcr.io/<owner>/synopixtri and, when the DOCKERHUB_USERNAME and DOCKERHUB_TOKEN
 # secrets exist, to Docker Hub too (the only registry the DSM 6 Docker app can search):
-#   push on main  -> :edge          (latest development build, to try on the NAS)
-#   tag vX.Y.Z    -> :X.Y.Z, :X.Y, :latest
+#   run on main         -> :edge  (latest development build, to try on the NAS)
+#   run on a vX.Y.Z tag -> :X.Y.Z, :X.Y, :latest
 on:
-  push:
-    branches: [main]
-    tags: ["v*"]
   workflow_dispatch:
 
 jobs:
